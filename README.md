@@ -1,55 +1,77 @@
 # Hi, I'm Benjamin Mclee 👋
 
-**Fullstack Developer** · Cybersecurity Student @ University of Port Harcourt, Nigeria
+**Full-Stack Developer** · Cybersecurity Student @ University of Port Harcourt, Nigeria
 
-I build production web products for Nigerian users — while still in school.
+I build practical software products, AI-assisted developer tools, and digital services focused on real problems and accessible development workflows.
 
 ---
 
-## 🚀 Live Projects
+## 🚀 Selected Projects
 
 ### 🧾 TaxForge NG — [taxforgeng.com](https://taxforgeng.com)
-> Nigerian tax compliance SaaS built for the **2026 Nigeria Tax Act**
+> Nigerian tax compliance and business management platform built around the **2026 Nigeria Tax Act**
 
-Full SaaS platform covering CIT, VAT, WHT, PIT/PAYE, payroll, invoicing, and expense tracking for Nigerian individuals and businesses.
+A full-stack platform covering CIT, VAT, WHT, PIT/PAYE, payroll, invoicing, and expense tracking for Nigerian individuals and businesses.
 
 - 💳 Paystack subscription billing
-- 📱 Native Android APK via Capacitor
+- 📱 Android application via Capacitor
 - 📶 Offline-first PWA with service workers
-- 📄 PDF export, QR code generation, OCR document scanning
-- 🔐 Supabase Auth + Postgres + Edge Functions
-- ✅ GitHub Actions CI with Vitest unit & integration tests
+- 📄 PDF export, QR code generation, and OCR document scanning
+- 🔐 Supabase Auth, PostgreSQL, and Edge Functions
+- ✅ GitHub Actions CI with Vitest unit and integration tests
 
-**Stack:** React 18 · TypeScript · Vite · Supabase · Capacitor · Paystack · Tailwind CSS · shadcn/ui · Framer Motion · jsPDF · Tesseract.js
+**Stack:** React 18 · TypeScript · Vite · Supabase · PostgreSQL · Capacitor · Paystack · Tailwind CSS · shadcn/ui · Framer Motion · jsPDF · Tesseract.js
 
 ---
 
 ### 📚 CyberWiki Uniport — [uniportcyber.vercel.app](https://uniportcyber.vercel.app)
-> AI-powered academic knowledge platform for Uniport's Cybersecurity Department
+> AI-powered academic knowledge platform for the University of Port Harcourt's Cybersecurity Department
 
-Students contribute course notes and past-question solutions. Gemini AI validates each submission for quality. Approved contributions are synthesized into a single textbook-quality study document per course — searchable, exportable as PDF, and continuously updated.
+A collaborative academic platform where students contribute course notes and past-question solutions. AI validates submissions, and approved contributions are synthesized into course study materials that can be searched and exported.
 
-- 🎓 Matriculation-number authentication (matric ID → Supabase Auth)
-- 🤖 Gemini 2.5 AI content validation pipeline
-- 📖 AI study note synthesis per course
-- 🏆 Leaderboard + tiered user roles (pending → verified → trusted → admin)
-- 🧠 CyberMentor AI study assistant with usage limits
-- 📐 KaTeX math · Mermaid diagrams · PDF.js viewer · Word doc parsing
-- 📊 PostHog analytics · Playwright E2E tests
+- 🎓 Matriculation-number authentication
+- 🤖 Gemini-powered AI content validation
+- 📖 AI-assisted study-note synthesis
+- 🏆 Leaderboard and tiered user roles
+- 🧠 CyberMentor AI study assistant
+- 📐 KaTeX · Mermaid diagrams · PDF.js · Word document parsing
+- 📊 PostHog analytics · Playwright end-to-end tests
 
-**Stack:** React 18 · TypeScript · Vite · Supabase · Gemini AI · Claude API · Tailwind CSS · shadcn/ui · PostHog · Playwright · Vitest
+**Stack:** React 18 · TypeScript · Vite · Supabase · PostgreSQL · Gemini AI · Claude API · Tailwind CSS · shadcn/ui · PostHog · Playwright · Vitest
 
 ---
 
-## 🛠️ Stack
+## 🧰 In Development
+
+### ⚙️ MCP Hub — AI Developer Infrastructure & CI/CD Workflow Platform
+> Building a central integration layer that helps developers use AI assistants and automation tools without needing expensive hardware or infrastructure.
+
+MCP Hub is a modular platform built around the Model Context Protocol (MCP). It connects AI assistants to development tools, repositories, local environments, and external services through a unified gateway and dashboard.
+
+- 🔌 Integrates tools and services such as GitHub, Supabase, and controlled filesystem access
+- 🧪 Supports development and CI/CD workflows, including build checks, type-checking, tests, and Git operations
+- 🧭 Provides a central dashboard, connector management, per-tool access controls, and activity monitoring
+- 💻 Includes system-resource monitoring to help developers understand the machine running their tools
+- 🌱 Designed to make AI-assisted development and automation more accessible to developers with limited computing resources and budgets
+- ☁️ Cloud-hosted architecture and a public release are currently in development
+
+**Stack:** Node.js · TypeScript · MCP · GitHub Actions · Supabase · HTTP/Streamable HTTP · SSE
+
+**Source:** [MCP Hub repository](https://github.com/Stanley42442/MCP_HUB) *(currently private; access can be discussed)*
+
+---
+
+## 🛠️ Core Technologies
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-B73BFE?style=flat&logo=vite&logoColor=FFD62E)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
 
 ---
 
@@ -62,4 +84,4 @@ Students contribute course notes and past-question solutions. Gemini AI validate
 
 ---
 
-*Year 3 Cybersecurity · University of Port Harcourt · Port Harcourt, Nigeria*
+*Cybersecurity Student · University of Port Harcourt · Port Harcourt, Nigeria*
