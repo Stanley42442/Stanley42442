@@ -1,4 +1,4 @@
-# Hi, I'm Benjamin Mclee 👋
+# Hi, I'm Gillespie B. M. Tobechukwu 👋
 
 **Full-Stack Developer** · Cybersecurity Student @ University of Port Harcourt, Nigeria
 
@@ -8,7 +8,7 @@ I build practical software products, AI-assisted developer tools, and digital se
 
 ## 🚀 Selected Projects
 
-### 🧾 TaxForge NG — [taxforgeng.com](https://taxforgeng.com)
+### 🧾 TaxForge NG — [taxforgeng.vercel.app](https://taxforgeng.vercel.app)
 > Nigerian tax compliance and business management platform built around the **2026 Nigeria Tax Act**
 
 A full-stack platform covering CIT, VAT, WHT, PIT/PAYE, payroll, invoicing, and expense tracking for Nigerian individuals and businesses.
@@ -79,7 +79,7 @@ MCP Hub is a modular platform built around the Model Context Protocol (MCP). It 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/gillespie-benjamin-69243525b)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:benjamingillespie290@gmail.com)
-[![TaxForge NG](https://img.shields.io/badge/TaxForge_NG-Live-green?style=flat)](https://taxforgeng.com)
+[![TaxForge NG](https://img.shields.io/badge/TaxForge_NG-Live-green?style=flat)](https://taxforgeng.vercel.app)
 [![CyberWiki](https://img.shields.io/badge/CyberWiki-Live-green?style=flat)](https://uniportcyber.vercel.app)
 
 ---
